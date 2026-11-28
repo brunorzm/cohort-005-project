@@ -1,3 +1,7 @@
+## Domain language
+
+Use the terms in `GLOSSARY.md` for purchases, refunds, and earnings in all user-facing copy, emails, and code comments.
+
 ## Verification checks
 
 Do these checks in this order before you report a change to `app/` as complete:
